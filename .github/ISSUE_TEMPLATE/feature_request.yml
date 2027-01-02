@@ -1,0 +1,51 @@
+name: Feature request
+description: Request a new capability in Gamio.
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        [Search existing issues](https://github.com/bnacci/gamio/issues) and read the [Code of Conduct](https://github.com/bnacci/gamio/blob/main/CODE_OF_CONDUCT.md).
+
+        **This form is public.** Use fictional users. Remove credentials, personal data and production records. For vulnerabilities, use the [security reporting instructions](https://github.com/bnacci/gamio/blob/main/CONTRIBUTING.md#report-a-bug).
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - XP and levels
+        - Badge awards
+        - Leaderboard or ranking
+        - Migrations or database
+        - Model or trait
+        - Configuration or service provider
+        - Artisan commands
+        - Other or unsure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What should a Laravel application be able to do with Gamio?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: Describe a concrete example and how you would know the feature works.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds
+      description: What have you tried? Why is it insufficient?
+  - type: textarea
+    id: impact
+    attributes:
+      label: Compatibility and trade-offs
+      description: Consider existing users, earned XP, badges and database upgrades.
