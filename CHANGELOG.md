@@ -2,8 +2,6 @@
 
 [English](CHANGELOG.md) · [Português (Brasil)](CHANGELOG.pt-BR.md) · [Español](CHANGELOG.es.md) · [日本語](CHANGELOG.ja.md)
 
-## [Unreleased](https://github.com/bnacci/gamio/compare/v1.0.0...main)
-
 Changes since v1.0.0 cover tests, CI and contribution guides. The package API and database schema are unchanged.
 
 ### Tests and CI

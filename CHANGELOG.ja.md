@@ -2,8 +2,6 @@
 
 [English](CHANGELOG.md) · [Português (Brasil)](CHANGELOG.pt-BR.md) · [Español](CHANGELOG.es.md) · [日本語](CHANGELOG.ja.md)
 
-## [未リリース](https://github.com/bnacci/gamio/compare/v1.0.0...main)
-
 v1.0.0 以降の変更は、テスト、CI、コントリビューションガイドに限られます。パッケージの API とデータベーススキーマに変更はありません。
 
 ### テストと CI
